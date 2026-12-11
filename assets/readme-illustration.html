@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;600;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}
+body{font-family:'Public Sans',sans-serif;background:#f5f5f4;color:#1c1917;padding:32px;width:1200px}
+.wrap{display:grid;grid-template-columns:390px 1fr;gap:32px;align-items:start}
+.shot{border-radius:16px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.12),0 8px 24px rgba(0,0,0,.08)}
+.shot img{display:block;width:390px}
+.cap{font-size:14px;margin-top:10px}
+.prompt{background:#fff;border:1px solid #e7e5e4;border-radius:12px;padding:14px 18px;font-size:16px;margin-bottom:16px}
+.prompt b{color:#0f766e;font-weight:600}
+.card{background:#fff;border:1px solid #e7e5e4;border-radius:12px;padding:20px 22px}
+h2{font-size:18px;font-weight:700;margin-bottom:14px}
+ol{list-style:none;padding:0;display:grid;gap:12px}
+li{display:grid;grid-template-columns:72px 1fr;gap:12px;font-size:15px;line-height:1.4}
+.sev{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;padding:3px 0;border-radius:6px;text-align:center;height:fit-content}
+.high{background:#fee2e2;color:#991b1b}.med{background:#fef3c7;color:#92400e}
+.n{font-family:'JetBrains Mono',monospace;font-size:13px;color:#44403c}
+.ledger{margin-top:16px;padding-top:14px;border-top:1px solid #e7e5e4;font-size:14px}
+</style></head><body>
+<div class="wrap">
+<div><div class="shot"><img src="capture-390x640-bottom.png" alt=""></div>
+<p class="cap">390×640 @ 2×, scrolled to the bottom</p></div>
+<div>
+<div class="prompt"><b>You:</b> Run a visual review of podcasts.html before I show it to anyone.</div>
+<div class="card">
+<h2>Defects, most severe first</h2>
+<ol>
+<li><span class="sev high">High</span><div>The fixed dock covers the last row ("Slow mornings") when scrolled to the bottom. <span class="n">dock top 523 px; row bottom 532 px</span>. A full-page screenshot would not show this.</div></li>
+<li><span class="sev med">Medium</span><div>The mini-player progress bar stops short of the right edge. <span class="n">right edge 368 px; viewport 390 px</span></div></li>
+<li><span class="sev med">Medium</span><div>Uneven gap between rows 3 and 4. <span class="n">28 px; the other gaps are 12 px</span></div></li>
+<li><span class="sev med">Medium</span><div>The "Recent episodes" label is indented past the title and cards. <span class="n">left edge 28 px vs 16 px</span></div></li>
+<li><span class="sev med">Medium</span><div>Play buttons are too small to tap reliably. <span class="n">30×30 px; minimum 44 px</span></div></li>
+</ol>
+<p class="ledger"><b>Coverage ledger:</b> 390×640 at the top and bottom of the scroll, each linked to its screenshot.</p>
+</div></div></div>
+</body></html>
